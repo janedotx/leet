@@ -3,7 +3,7 @@
 class Deque
   def new(val, nextDeque)
     @val = val
-    @nextDeque = nextDeque
+    @next = nextDeque
   end
 end
 
